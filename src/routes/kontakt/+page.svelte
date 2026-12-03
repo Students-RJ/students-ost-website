@@ -29,7 +29,7 @@
             </div>
             <div class="position position-5">
                 <p class="role">IT</p>
-                <h3>Nico Tuscano</h3>
+                <h3>Gioele Petrillo</h3>
             </div>
             <div class="position position-6">
                 <p class="role">Eventhead</p>
